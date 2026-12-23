@@ -1,0 +1,323 @@
+{
+  "main": {
+    "id": "029cc2b0790ab8fb",
+    "type": "split",
+    "children": [
+      {
+        "id": "6ea7d39f06aaf73a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "524b6c191a3aee12",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Мат проф/Неделя 9/Арифметическая прогрессия.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Арифметическая прогрессия"
+            }
+          },
+          {
+            "id": "bc80cc16c3c9fd3b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/darni/.config/opencode/AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AGENTS"
+            }
+          },
+          {
+            "id": "0d30427eaf1c5c4d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/darni/.config/opencode/AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AGENTS"
+            }
+          },
+          {
+            "id": "7b1c28d3acd3fbf1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/darni/.config/opencode/AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AGENTS"
+            }
+          },
+          {
+            "id": "62f6d23cc9f59c5e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/darni/AI/plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "plan"
+            }
+          },
+          {
+            "id": "e99b45291fe2c323",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/darni/.config/opencode/AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AGENTS"
+            }
+          },
+          {
+            "id": "947875952a4d66d1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/darni/.config/opencode/AGENTS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AGENTS"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0d9711e93dc34a90",
+    "type": "split",
+    "children": [
+      {
+        "id": "dddcb17b2aae4923",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "179d51bedccf511b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTime",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "601ab98b2e0a3018",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": " ",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "361fdfd77b4bff76",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 222.92578125
+  },
+  "right": {
+    "id": "d4f351ae94c2e485",
+    "type": "split",
+    "children": [
+      {
+        "id": "1933c8fd2794f11f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2eab355b5cb2e826",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "574aa9eb79ca98e0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки"
+            }
+          },
+          {
+            "id": "c3d240845ea0e54f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "35367d54a23e9033",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "1f1b3713acfc79cc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "947875952a4d66d1",
+  "lastOpenFiles": [
+    "Мат проф/Неделя 9/Арифметическая прогрессия.md",
+    "file:/home/darni/Загрузки/Арифметическая_прогрессия.md",
+    "file:/home/darni/Загрузки/Двумерные_массивы.md",
+    "Информатика/Неделя 9/Двумерные массивы.md",
+    "zz/Шпаргалка Логарифмы и область допустимых значений (ОДЗ).md",
+    "Мат проф/Неделя 9/Сложные задачи ЕНТ на тему функций.md",
+    "Информатика/Неделя 9/Одномерные массивы (списки в Python).md",
+    "Мат грам/Неделя 8/Графики зависимостей.md",
+    "Ист кз/Неделя 8/Государственно-административное устройство Казахского ханства. Культура казахов.md",
+    "Мат грам/Неделя 8/Диаграммы теория и разбор задач.md",
+    "Ист кз/Неделя 8/Казахское ханство от Керея до Тауке.md",
+    "Мат проф/Неделя 8/Монотонность и экстремумы сложных функций.md",
+    "Информатика/Неделя 8/Вложенные циклы и управление уровнями в Python.md",
+    "file:/home/darni/Загрузки/Сложные_задачи_ЕНТ_функции.md",
+    "Мат проф/Неделя 9",
+    "Информатика/Без названия.md",
+    "Информатика/Неделя 9",
+    "file:/home/darni/Загрузки/Одномерные_массивы.md",
+    "file:/home/darni/Загрузки/Графики_математическая_грамотность.md",
+    "file:/home/darni/Загрузки/Госустройство_и_культура_казахов.md",
+    "file:/home/darni/Загрузки/code_artifact(1).md",
+    "Мат грам/Неделя 8",
+    "Мат грам/Без названия.md",
+    "file:/home/darni/Загрузки/Казахское_ханство_от_Керея_до_Тауке.md",
+    "Ист кз/Без названия.md",
+    "Ист кз/Неделя 8",
+    "file:/home/darni/Загрузки/code_artifact.md",
+    "file:/home/darni/Загрузки/python.md",
+    "file:/home/darni/Загрузки/Сдвиги_растяжения_и_отражения_графиков.md",
+    "Мат проф/Неделя 8/Сдвиги, растяжения и отражения графиков.md",
+    "Мат проф/Неделя 8",
+    "Информатика/Неделя 8",
+    "Мат грам/Неделя 7",
+    "Ист кз/Неделя 7",
+    "Мат проф/Неделя 7",
+    "Информатика/Неделя 7",
+    "Pasted image 20261029092517.png",
+    "Pasted image 20261030093853.png",
+    "Pasted image 20261105170255.png",
+    "Снимок экрана_20261112_142612.png",
+    "Pasted image 20261112142348.png",
+    "Pasted image 20261029092454.png",
+    "Pasted image 20261026171227.png",
+    "Pasted image 20261026171134.png",
+    "Pasted image 20261026171636.png",
+    "Без названия 1.canvas",
+    "Без названия.canvas"
+  ]
+}
