@@ -4,109 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "6ea7d39f06aaf73a",
+        "id": "ccb67eee31bdc8b3",
         "type": "tabs",
         "children": [
           {
-            "id": "524b6c191a3aee12",
+            "id": "5513c6b6a3d7ce11",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Мат проф/Неделя 9/Арифметическая прогрессия.md",
+                "file": "Информатика/Неделя 9/Сортировка массивов.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Арифметическая прогрессия"
+              "title": "Сортировка массивов"
             }
           },
           {
-            "id": "bc80cc16c3c9fd3b",
+            "id": "9c2648ed9888cb48",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:/home/darni/.config/opencode/AGENTS.md",
+                "file": "Мат проф/Неделя 9/Геометрическая прогрессия.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "AGENTS"
-            }
-          },
-          {
-            "id": "0d30427eaf1c5c4d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/darni/.config/opencode/AGENTS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AGENTS"
-            }
-          },
-          {
-            "id": "7b1c28d3acd3fbf1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/darni/.config/opencode/AGENTS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AGENTS"
-            }
-          },
-          {
-            "id": "62f6d23cc9f59c5e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/darni/AI/plan.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "plan"
-            }
-          },
-          {
-            "id": "e99b45291fe2c323",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/darni/.config/opencode/AGENTS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AGENTS"
-            }
-          },
-          {
-            "id": "947875952a4d66d1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/home/darni/.config/opencode/AGENTS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AGENTS"
+              "title": "Геометрическая прогрессия"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -168,7 +104,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 222.92578125
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "d4f351ae94c2e485",
@@ -270,8 +207,12 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "947875952a4d66d1",
+  "active": "9c2648ed9888cb48",
   "lastOpenFiles": [
+    "file:/home/darni/Загрузки/Геометрическая_прогрессия.md",
+    "Мат проф/Неделя 9/Геометрическая прогрессия.md",
+    "Информатика/Неделя 9/Сортировка массивов.md",
+    "file:/home/darni/Загрузки/Сортировка_массивов.md",
     "Мат проф/Неделя 9/Арифметическая прогрессия.md",
     "file:/home/darni/Загрузки/Арифметическая_прогрессия.md",
     "file:/home/darni/Загрузки/Двумерные_массивы.md",
@@ -298,10 +239,6 @@
     "file:/home/darni/Загрузки/Казахское_ханство_от_Керея_до_Тауке.md",
     "Ист кз/Без названия.md",
     "Ист кз/Неделя 8",
-    "file:/home/darni/Загрузки/code_artifact.md",
-    "file:/home/darni/Загрузки/python.md",
-    "file:/home/darni/Загрузки/Сдвиги_растяжения_и_отражения_графиков.md",
-    "Мат проф/Неделя 8/Сдвиги, растяжения и отражения графиков.md",
     "Мат проф/Неделя 8",
     "Информатика/Неделя 8",
     "Мат грам/Неделя 7",
